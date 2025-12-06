@@ -11,7 +11,7 @@
 
 export const colors = {
   brand: {
-    stanfordCardinal: '#8C1515',
+    stanfordCardinal: '#FF69B4',
     stanfordTan: '#D2C295',
     stanfordPine: '#2E2D29',
     stanfordWhite: '#FFFFFF',
@@ -52,7 +52,7 @@ export const spacing = {
   scale: {
     xs: 4,
     sm: 8,
-    md: 12,
+    md: 40,
     lg: 16,
     xl: 24,
     '2xl': 32,
